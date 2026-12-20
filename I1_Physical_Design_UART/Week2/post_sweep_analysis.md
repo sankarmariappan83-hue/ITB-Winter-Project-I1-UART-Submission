@@ -84,3 +84,20 @@ All configurations generated final GDS files, final timing reports, and detailed
 The experiment demonstrates how clock period and target utilization affect physical-design metrics such as timing slack, cell area, and routing wirelength.
 
 The consolidated measurements are available in results_summary.csv.
+
+## 7. Prediction Evaluation Summary
+
+| Prediction | Expected Result | Experimental Result | Evaluation |
+|---|---|---|---|
+| P1 | Longer clock periods improve timing slack | Slack increased from approximately 5.6 ns to 29.6 ns | Supported |
+| P2 | Higher utilization may increase congestion | Wirelength varied without a consistent trend; zero detailed-routing violations | Partially evaluated |
+| P3 | Shorter clock periods may increase dynamic power | Comparable activity-based power measurements unavailable | Inconclusive |
+| P4 | Moderate utilization and relaxed timing provide a balanced result | R05 (20 ns, 40%) provides a reasonable balance | Reasonable candidate |
+
+## 8. Experimental Limitations
+
+1. Power measurements were not available for all configurations.
+2. Global-route wirelength alone cannot establish routing congestion.
+3. Detailed-routing violation counts do not replace independent foundry signoff DRC.
+4. The results represent the tested Sky130HD UART implementation and should not be generalized to all designs.
+

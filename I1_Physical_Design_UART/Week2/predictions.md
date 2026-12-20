@@ -1,5 +1,8 @@
 # Week 2 – UART Physical Design Predictions
 
+**Prediction commit timestamp:** 2026-12-20 18:37:06 IST
+**Original Git commit:** 0dae656
+
 **Project:** Physical Design of UART  
 **Track:** I-1  
 **Platform:** Sky130HD  
@@ -64,15 +67,13 @@ The 20 ns or 30 ns configurations with 40% core utilization may provide a reason
 
 ## Post-Sweep Prediction Analysis
 
-This section will be completed after executing all 12 physical-design runs.
-
 | Prediction | Actual Observation | Result |
 |---|---|---|
-| P1 | To be measured | Pending |
-| P2 | To be measured | Pending |
-| P3 | To be measured | Pending |
-| P4 | To be measured | Pending |
+| P1 | Reported worst slack increased from approximately 5.6 ns at 10 ns to 29.6 ns at 40 ns. | Supported |
+| P2 | Global-route wirelength varied across utilization settings without a consistent increasing trend. | Partially evaluated |
+| P3 | Comparable activity-based power measurements were unavailable, so no power trend could be confirmed. | Inconclusive |
+| P4 | R05 (20 ns, 40% utilization) provided a reasonable balance of timing, area and routing metrics. | Reasonable candidate |
 
 ## Conclusion
 
-The predictions will be compared against the measured physical-design results from all 12 configurations. Any differences between predicted and actual results will be explained using timing, area, power and routing reports.
+The four pre-run predictions were compared against the results of all 12 physical-design configurations. P1 was supported, P2 was only partially evaluated, P3 remained inconclusive due to unavailable power measurements, and P4 identified R05 as a reasonable balanced candidate. Detailed observations and experimental limitations are documented in post_sweep_analysis.md.

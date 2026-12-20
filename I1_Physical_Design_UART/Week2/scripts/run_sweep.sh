@@ -17,21 +17,8 @@ export SWAP_ARITH_OPERATORS=0
 unset PYTHONHOME
 unset PYTHONPATH
 
-cd "$FLOW" || exit 1
-
-if ! grep -q '^set clk_period' "$BASE_SDC"; then
-    echo "ERROR: Clock-period setting not found in $BASE_SDC"
-    exit 1
-fi
-
-echo "Run,Period_ns,Utilization_percent,Exit_code,Start,End" > "$CSV"
-
-for period in 10 10 10 20 20 20 30 30 30 40 40 40
-do
-    :
-done
-
 runs=(
+"R01 10 30"
 "R02 10 40"
 "R03 10 50"
 "R04 20 30"
@@ -45,19 +32,41 @@ runs=(
 "R12 40 50"
 )
 
+echo "UART physical design sweep: 12 configurations"
+printf '%s\n' "${runs[@]}"
+
+# Prevent accidental reruns and overwriting of existing results.
+if [[ "${CONFIRM_RERUN:-NO}" != "YES" ]]; then
+    echo
+    echo "Safety check: existing experiments will NOT be rerun."
+    echo "To intentionally rerun all 12 experiments, use:"
+    echo "CONFIRM_RERUN=YES ./scripts/run_sweep.sh"
+    exit 0
+fi
+
+cd "$FLOW" || exit 1
+
+if ! grep -q '^set clk_period' "$BASE_SDC"; then
+    echo "ERROR: Base clock-period setting not found."
+    exit 1
+fi
+
+echo "Run,Period_ns,Utilization_percent,Exit_code,Start,End" > "$CSV"
+
 for item in "${runs[@]}"; do
     read -r run period util <<< "$item"
 
-    SDC="$WEEK2/scripts/constraint_${run}.sdc"
+    if [[ "$run" == "R01" ]]; then
+        SDC="$BASE_SDC"
+    else
+        SDC="$WEEK2/scripts/constraint_${run}.sdc"
+        sed -E "s/^set clk_period .*/set clk_period ${period}.0/" \
+            "$BASE_SDC" > "$SDC"
+    fi
+
     LOG="$WEEK2/logs/${run}_make.log"
 
-    sed -E "s/^set clk_period .*/set clk_period ${period}.0/" \
-        "$BASE_SDC" > "$SDC"
-
-    echo
-    echo "======================================"
     echo "Starting $run: ${period} ns, ${util}% utilization"
-    echo "======================================"
 
     start=$(date '+%Y-%m-%d %H:%M:%S')
 
@@ -74,13 +83,7 @@ for item in "${runs[@]}"; do
 
     echo "$run,$period,$util,$rc,$start,$end" >> "$CSV"
 
-    if [ "$rc" -eq 0 ]; then
-        echo "$run completed successfully."
-    else
-        echo "$run failed with exit code $rc. Continuing."
-    fi
+    echo "$run completed with exit code $rc"
 done
 
-echo
 echo "Sweep execution finished."
-echo "Execution record: $CSV"
