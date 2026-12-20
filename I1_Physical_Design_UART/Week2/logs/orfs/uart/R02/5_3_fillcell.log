@@ -1,0 +1,18 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week2/orfs_work/results/sky130hd/uart/R02/5_2_route.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week2/orfs_work/results/sky130hd/uart/R02/5_1_grt.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+[INFO DPL-0001] Placed 1102 filler instances.
+Design area 5585 um^2 49% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week2/orfs_work/results/sky130hd/uart/R02/5_3_fillcell.odb
+Elapsed time: 0:00.49[h:]min:sec. CPU time: user 0.39 sys 0.08 (95%). Peak memory: 131796KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_3_fillcell           .odb          0        0     0.96      128 8bc8e7ef76

@@ -1,0 +1,6 @@
+violation type: Metal Spacing
+	srcs: net:VDD net:rx_frame_error
+	bbox = (109.7900, 76.3250) - (110.0900, 76.3500) on Layer met3
+violation type: Metal Spacing
+	srcs: net:VDD net:rx_frame_error
+	bbox = (109.7900, 76.3250) - (110.7300, 76.3500) on Layer met3
