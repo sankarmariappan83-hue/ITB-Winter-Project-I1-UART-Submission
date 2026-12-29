@@ -1,0 +1,2028 @@
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/synth.sh /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/synth_canonicalize.tcl /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/logs/sky130hd/uart/W3_REF01/1_1_yosys_canonicalize.log
+Using ABC speed script.
+1. Executing Liberty frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/designs/src/uart_physical/uart.v
+4. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/designs/src/uart_physical/uart_tx.v
+5. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/designs/src/uart_physical/uart_rx.v
+6. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_clkgate_hd.v
+7. Executing HIERARCHY pass (managing design hierarchy).
+8. Executing AST frontend in derive mode using pre-parsed AST for module `\uart'.
+8.1. Analyzing design hierarchy..
+8.2. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+8.3. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+8.4. Analyzing design hierarchy..
+8.5. Analyzing design hierarchy..
+9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module $paramod\uart_rx\DATA_WIDTH=s32'00000000000000000000000000001000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\uart_tx\DATA_WIDTH=s32'00000000000000000000000000001000 because it contains processes (run 'proc' command first).
+10. Executing RTLIL backend.
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: e45f294d36, time: 0.34s, user: 0.24s, system: 0.04s, MEM: 24.58 MB peak
+Yosys 0.71+230 (git sha1 f144d5186, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 77% 4x read_liberty (0 sec), 10% 2x write_rtlil (0 sec), ...
+Elapsed time: 0:00.40[h:]min:sec. CPU time: user 0.31 sys 0.07 (95%). Peak memory: 26212KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        0     0.95       25 62489d7785
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/synth.sh /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/synth.tcl /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/logs/sky130hd/uart/W3_REF01/1_2_yosys.log
+Using ABC speed script.
+1. Executing RTLIL frontend.
+2. Executing HIERARCHY pass (managing design hierarchy).
+2.1. Analyzing design hierarchy..
+2.2. Analyzing design hierarchy..
+3. Executing SYNTH pass.
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+3.1.1. Analyzing design hierarchy..
+3.1.2. Analyzing design hierarchy..
+3.2. Executing PROC pass (convert processes to netlists).
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+3.3. Executing CHECK pass (checking for obvious problems).
+3.4. Executing FLATTEN pass (flatten design).
+3.5. Executing OPT_EXPR pass (perform const folding).
+3.6. Executing CHECK pass (checking for obvious problems).
+3.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8. Executing OPT pass (performing simple optimizations).
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8.8. Executing OPT_EXPR pass (perform const folding).
+3.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.8.12. Executing OPT_MERGE pass (detect identical cells).
+3.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8.15. Executing OPT_EXPR pass (perform const folding).
+3.8.16. Finished fast OPT passes. (There is nothing left to do.)
+3.9. Executing FSM pass (extract and optimize FSM).
+3.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+3.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+3.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+3.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+3.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+3.10. Executing OPT pass (performing simple optimizations).
+3.10.1. Executing OPT_EXPR pass (perform const folding).
+3.10.2. Executing OPT_MERGE pass (detect identical cells).
+3.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.10.5. Executing OPT_MERGE pass (detect identical cells).
+3.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.10.8. Executing OPT_EXPR pass (perform const folding).
+3.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.10.12. Executing OPT_MERGE pass (detect identical cells).
+3.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.10.15. Executing OPT_EXPR pass (perform const folding).
+3.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.10.19. Executing OPT_MERGE pass (detect identical cells).
+3.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.10.22. Executing OPT_EXPR pass (perform const folding).
+3.10.23. Finished fast OPT passes. (There is nothing left to do.)
+3.11. Executing WREDUCE pass (reducing word size of cells).
+3.12. Executing PEEPOPT pass (run peephole optimizers).
+3.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.14. Executing ALUMACC pass (create $alu and $macc cells).
+3.15. Executing SHARE pass (SAT-based resource sharing).
+3.16. Executing OPT pass (performing simple optimizations).
+3.16.1. Executing OPT_EXPR pass (perform const folding).
+3.16.2. Executing OPT_MERGE pass (detect identical cells).
+3.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.16.5. Executing OPT_MERGE pass (detect identical cells).
+3.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.8. Executing OPT_EXPR pass (perform const folding).
+3.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.16.12. Executing OPT_MERGE pass (detect identical cells).
+3.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.15. Executing OPT_EXPR pass (perform const folding).
+3.16.16. Finished fast OPT passes. (There is nothing left to do.)
+3.17. Executing MEMORY pass.
+3.17.1. Executing OPT_MEM pass (optimize memories).
+3.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+3.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+3.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+3.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+3.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+3.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+3.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+3.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+4. Executing SYNTH pass.
+4.1. Executing OPT pass (performing simple optimizations).
+4.1.1. Executing OPT_EXPR pass (perform const folding).
+4.1.2. Executing OPT_MERGE pass (detect identical cells).
+4.1.3. Executing OPT_DFF pass (perform DFF optimizations).
+4.1.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.1.5. Rerunning OPT passes. (Removed registers in this run.)
+4.1.6. Executing OPT_EXPR pass (perform const folding).
+4.1.7. Executing OPT_MERGE pass (detect identical cells).
+4.1.8. Executing OPT_DFF pass (perform DFF optimizations).
+4.1.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.1.10. Finished fast OPT passes.
+4.2. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+4.3. Executing OPT pass (performing simple optimizations).
+4.3.1. Executing OPT_EXPR pass (perform const folding).
+4.3.2. Executing OPT_MERGE pass (detect identical cells).
+4.3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+4.3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+4.3.5. Executing OPT_MERGE pass (detect identical cells).
+4.3.6. Executing OPT_SHARE pass.
+4.3.7. Executing OPT_DFF pass (perform DFF optimizations).
+4.3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.3.9. Executing OPT_EXPR pass (perform const folding).
+4.3.10. Rerunning OPT passes. (Maybe there is more to do..)
+4.3.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+4.3.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+4.3.13. Executing OPT_MERGE pass (detect identical cells).
+4.3.14. Executing OPT_SHARE pass.
+4.3.15. Executing OPT_DFF pass (perform DFF optimizations).
+4.3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.3.17. Executing OPT_EXPR pass (perform const folding).
+4.3.18. Finished fast OPT passes. (There is nothing left to do.)
+4.4. Executing TECHMAP pass (map to technology primitives).
+4.4.1. Executing Verilog-2005 frontend: /home/vksankar18/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+4.4.2. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/common/lcu_kogge_stone.v
+4.4.3. Continuing TECHMAP pass.
+4.5. Executing OPT pass (performing simple optimizations).
+4.5.1. Executing OPT_EXPR pass (perform const folding).
+4.5.2. Executing OPT_MERGE pass (detect identical cells).
+4.5.3. Executing OPT_DFF pass (perform DFF optimizations).
+4.5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+4.5.5. Finished fast OPT passes.
+4.6. Executing HIERARCHY pass (managing design hierarchy).
+4.6.1. Analyzing design hierarchy..
+4.6.2. Analyzing design hierarchy..
+4.7. Printing statistics.
+4.8. Executing CHECK pass (checking for obvious problems).
+5. Executing OPT pass (performing simple optimizations).
+5.1. Executing OPT_EXPR pass (perform const folding).
+5.2. Executing OPT_MERGE pass (detect identical cells).
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+5.5. Executing OPT_MERGE pass (detect identical cells).
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+5.8. Executing OPT_EXPR pass (perform const folding).
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+5.12. Executing OPT_MERGE pass (detect identical cells).
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+5.15. Executing OPT_EXPR pass (perform const folding).
+5.16. Finished fast OPT passes. (There is nothing left to do.)
+6. Executing EXTRACT_FA pass (find and extract full/half adders).
+7. Executing TECHMAP pass (map to technology primitives).
+7.1. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_adders_hd.v
+7.2. Continuing TECHMAP pass.
+8. Executing TECHMAP pass (map to technology primitives).
+8.1. Executing Verilog-2005 frontend: /home/vksankar18/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+8.2. Continuing TECHMAP pass.
+9. Executing OPT pass (performing simple optimizations).
+9.1. Executing OPT_EXPR pass (perform const folding).
+9.2. Executing OPT_MERGE pass (detect identical cells).
+9.3. Executing OPT_DFF pass (perform DFF optimizations).
+9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+9.5. Finished fast OPT passes.
+10. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+11. Executing TECHMAP pass (map to technology primitives).
+11.1. Executing Verilog-2005 frontend: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_latch_hd.v
+11.2. Continuing TECHMAP pass.
+12. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+12.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+13. Executing OPT pass (performing simple optimizations).
+13.1. Executing OPT_EXPR pass (perform const folding).
+13.2. Executing OPT_MERGE pass (detect identical cells).
+13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+13.5. Executing OPT_MERGE pass (detect identical cells).
+13.6. Executing OPT_DFF pass (perform DFF optimizations).
+13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+13.8. Executing OPT_EXPR pass (perform const folding).
+13.9. Finished fast OPT passes. (There is nothing left to do.)
+14. Executing SETUNDEF pass (replace undef values with defined constants).
+abc -script /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/abc_speed.script -liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -constr /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/objects/sky130hd/uart/W3_REF01/abc.constr
+15. Executing ABC pass (technology mapping using ABC).
+15.1. Summary of detected clock domains:
+15.2. Extracting gate netlist of module `\uart' to `<abc-temp-dir>/input.blif'..
+15.2.1. Executed ABC.
+15.2.2. Re-integrating ABC results.
+16. Executing SPLITNETS pass (splitting up multi-bit signals).
+17. Executing OPT_CLEAN pass (remove unused cells and wires).
+18. Executing HILOMAP pass (mapping to constant drivers).
+19. Executing INSBUF pass (insert buffer cells for connected wires).
+20. Executing CHECK pass (checking for obvious problems).
+21. Printing statistics.
+22. Executing CHECK pass (checking for obvious problems).
+23. Executing Verilog backend.
+23.1. Executing BMUXMAP pass.
+23.2. Executing DEMUXMAP pass.
+End of script. Logfile hash: f9bf669d2a, time: 3.05s, user: 1.18s, system: 0.36s, MEM: 35.95 MB peak
+Yosys 0.71+230 (git sha1 f144d5186, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 50% 1x abc (1 sec), 10% 28x opt_clean (0 sec), ...
+Elapsed time: 0:03.13[h:]min:sec. CPU time: user 2.67 sys 0.44 (99%). Peak memory: 44188KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_2_yosys              .v            3        3     0.99       43 1e61909ca8
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/scripts/constraint_W3_REF01.sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_2_yosys.sdc
+touch -r /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/scripts/constraint_W3_REF01.sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_2_yosys.sdc
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+mkdir -p /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/objects/sky130hd/uart/W3_REF01
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 1_synth synth_odb
+Running synth_odb.tcl, stage 1_synth
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+[INFO ODB-0227] LEF file: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+link_design uart
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_2_yosys.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+eliminate_dead_logic
+Removed 0 unused instances and 0 unused nets.
+Design area 4767 um^2 100% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_synth.odb
+write_sdc -no_timestamp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_synth.sdc
+Elapsed time: 0:00.74[h:]min:sec. CPU time: user 0.64 sys 0.09 (98%). Peak memory: 129552KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_synth                .odb          0        1     0.99      126 69a65d686d
+1_synth                .sdc                                       f468c37346
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_1_floorplan floorplan
+Running floorplan.tcl, stage 2_1_floorplan
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_synth.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/1_synth.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+Master sky130_ef_sc_hd__decap_12 is loaded but not used in the design
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 556
+initialize_floorplan -utilization 45 -aspect_ratio 1.0 -core_space 1.0 -site unithd
+[INFO IFP-0107] Defining die area using utilization: 45.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.380, 2.720).
+[INFO IFP-0001] Added 37 rows of 222 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 104.925 104.925 ) um
+[INFO IFP-0101] Core BBox: (  1.380  2.720 ) ( 103.500 103.360 ) um
+[INFO IFP-0102] Core area:                        10277.357 um^2
+[INFO IFP-0103] Total instances area:              4767.072 um^2
+[INFO IFP-0104] Effective utilization:                0.464
+[INFO IFP-0105] Number of instances:                    556
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/make_tracks.tcl
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/fastroute.tcl
+set_dont_use "sky130_fd_sc_hd__probe_p_8 sky130_fd_sc_hd__probec_p_8 sky130_fd_sc_hd__lpflow_bleeder_1 sky130_fd_sc_hd__lpflow_clkbufkapwr_1 sky130_fd_sc_hd__lpflow_clkbufkapwr_16 sky130_fd_sc_hd__lpflow_clkbufkapwr_2 sky130_fd_sc_hd__lpflow_clkbufkapwr_4 sky130_fd_sc_hd__lpflow_clkbufkapwr_8 sky130_fd_sc_hd__lpflow_clkinvkapwr_1 sky130_fd_sc_hd__lpflow_clkinvkapwr_16 sky130_fd_sc_hd__lpflow_clkinvkapwr_2 sky130_fd_sc_hd__lpflow_clkinvkapwr_4 sky130_fd_sc_hd__lpflow_clkinvkapwr_8 sky130_fd_sc_hd__lpflow_decapkapwr_12 sky130_fd_sc_hd__lpflow_decapkapwr_3 sky130_fd_sc_hd__lpflow_decapkapwr_4 sky130_fd_sc_hd__lpflow_decapkapwr_6 sky130_fd_sc_hd__lpflow_decapkapwr_8 sky130_fd_sc_hd__lpflow_inputiso0n_1 sky130_fd_sc_hd__lpflow_inputiso0p_1 sky130_fd_sc_hd__lpflow_inputiso1n_1 sky130_fd_sc_hd__lpflow_inputiso1p_1 sky130_fd_sc_hd__lpflow_inputisolatch_1 sky130_fd_sc_hd__lpflow_isobufsrc_1 sky130_fd_sc_hd__lpflow_isobufsrc_16 sky130_fd_sc_hd__lpflow_isobufsrc_2 sky130_fd_sc_hd__lpflow_isobufsrc_4 sky130_fd_sc_hd__lpflow_isobufsrc_8 sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4"
+repair_tie_fanout -separation 0 sky130_fd_sc_hd__tt_025C_1v80/sky130_fd_sc_hd__conb_1/LO
+repair_tie_fanout -separation 0 sky130_fd_sc_hd__tt_025C_1v80/sky130_fd_sc_hd__conb_1/HI
+repair_timing -setup_margin 0 -hold_margin 0 -phases LEGACY -repair_tns 100 -match_cell_footprint -setup -skip_last_gasp -sequence unbuffer,sizeup,swap,vt_swap -verbose
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove 
+[INFO RSZ-0094] Found 17 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 17 out of 17 (100.00%) violating endpoints...
+[INFO RSZ-0221] Using custom phase sequence: LEGACY
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.573 |       -7.3 |       -7.2 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+       4* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+       5* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+       6* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+       7* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+       8* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+       9* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+      10* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+      10* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+      11* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+      12* |       0 |       3 |        0 |      0 |     0 |    +0.4% |   -0.060 |       -0.2 |       -0.5 |     17 | uart_rx_inst.data_reg\[0\]$_SDFFCE_PP0P_/DE
+      15* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      16* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      17* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      18* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      19* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      20* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      20* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      21* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      22* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+      22* |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |     17 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+    final |       0 |       4 |        0 |      0 |     1 |    +0.6% |    0.000 |        0.0 |        0.0 |      0 | uart_tx_inst.data_reg\[0\]$_DFFE_PP_/DE
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 4 instances: 4 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 1 instances.
+[INFO RSZ-0505] Runtime: 0.37s
+Default units for flow
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+   Layer   | Unit Resistance | Unit Capacitance 
+           |       (kohm/um) |          (pF/um)
+------------------------------------------------
+       li1 |        7.18e-02 |         1.50e-04
+      met1 |        1.21e-03 |         1.72e-04
+      met2 |        1.22e-03 |         1.36e-04
+      met3 |        1.66e-04 |         2.15e-04
+      met4 |        1.68e-04 |         1.48e-04
+      met5 |        1.84e-05 |         1.54e-04
+------------------------------------------------
+
+   Layer   | Via Resistance 
+           |         (kohm) 
+----------------------------
+      mcon |       9.25e-03 
+       via |       4.50e-03 
+      via2 |       3.37e-03 
+      via3 |       3.77e-04 
+      via4 |       5.80e-06 
+----------------------------
+Report metrics stage 2, floorplan final...
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 4793 um^2 47% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.odb
+write_sdc -no_timestamp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.sdc
+Elapsed time: 0:01.34[h:]min:sec. CPU time: user 0.96 sys 0.34 (96%). Peak memory: 148032KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_1_floorplan          .odb          1        1     0.97      144 ba1a8927c1
+2_1_floorplan          .sdc                                       f468c37346
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_2_floorplan_macro macro_place
+Running macro_place.tcl, stage 2_2_floorplan_macro
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 4793 um^2 47% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_2_floorplan_macro.odb
+Elapsed time: 0:00.56[h:]min:sec. CPU time: user 0.21 sys 0.34 (98%). Peak memory: 126584KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_2_floorplan_macro    .odb          0        1     0.98      123 ba1a8927c1
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_3_floorplan_tapcell tapcell
+Running tapcell.tcl, stage 2_3_floorplan_tapcell
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_2_floorplan_macro.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[INFO TAP-0005] Inserted 136 tapcells.
+Design area 4964 um^2 48% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_3_floorplan_tapcell.odb
+Elapsed time: 0:00.52[h:]min:sec. CPU time: user 0.23 sys 0.29 (99%). Peak memory: 125720KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_3_floorplan_tapcell  .odb          0        1     1.00      122 81fdeda27a
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 2_4_floorplan_pdn pdn
+Running pdn.tcl, stage 2_4_floorplan_pdn
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_3_floorplan_tapcell.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 0.01s
+Design area 4964 um^2 48% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_4_floorplan_pdn.odb
+Elapsed time: 0:00.60[h:]min:sec. CPU time: user 0.31 sys 0.28 (99%). Peak memory: 129572KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_4_floorplan_pdn      .odb          0        1     0.98      126 0a2ad589fb
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_4_floorplan_pdn.odb /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.odb
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_1_floorplan.sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.sdc
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_1_place_gp_skip_io global_place_skip_io
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+global_placement -skip_io -density 0.6 -pad_left 0 -pad_right 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  1.380  2.720 ) ( 103.500 103.360 ) um
+[INFO GPL-0016] Core area:                   10277.357 um^2
+[INFO GPL-0036] Movable instances area:       4793.347 um^2
+[INFO GPL-0037] Total instances area:         4963.510 um^2
+[INFO GPL-0035] Pin density area adjust:       523.440 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:               692
+[INFO GPL-0007] Movable instances:                 556
+[INFO GPL-0008] Fixed instances:                   136
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    595
+[INFO GPL-0011] Number of pins:                   2035
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 104.925 104.925 ) um
+[INFO GPL-0013] Placement BBox: (  1.380  2.720 ) ( 103.500 103.360 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                 10277.357 um^2
+[INFO GPL-0017] Fixed instances area:          170.163 um^2
+[INFO GPL-0018] Movable instances area:       5316.787 um^2
+[INFO GPL-0019] Utilization:                    52.604 %
+[INFO GPL-0020] Standard cells area:          5316.787 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 556	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:      9.563 um^2
+[INFO GPL-0025] Ideal bin area:                 15.938 um^2
+[INFO GPL-0026] Ideal bin count:                   644
+[INFO GPL-0027] Total bin area:              10277.357 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       6.383 *  6.290 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9820 |  1.167205e+03 |   +0.00% |  3.77e-14 |      
+       10 |   0.9788 |  1.055858e+03 |   -9.54% |  6.15e-14 |      
+       20 |   0.9781 |  1.055641e+03 |   -0.02% |  1.00e-13 |      
+       30 |   0.9777 |  1.056002e+03 |   +0.03% |  1.63e-13 |      
+       40 |   0.9776 |  1.056066e+03 |   +0.01% |  2.66e-13 |      
+       50 |   0.9776 |  1.055977e+03 |   -0.01% |  4.33e-13 |      
+       60 |   0.9775 |  1.056124e+03 |   +0.01% |  7.05e-13 |      
+       70 |   0.9772 |  1.056688e+03 |   +0.05% |  1.15e-12 |      
+       80 |   0.9763 |  1.058226e+03 |   +0.15% |  1.87e-12 |      
+       90 |   0.9744 |  1.061814e+03 |   +0.34% |  3.05e-12 |      
+      100 |   0.9704 |  1.068538e+03 |   +0.63% |  4.96e-12 |      
+      110 |   0.9664 |  1.081493e+03 |   +1.21% |  8.09e-12 |      
+      120 |   0.9626 |  1.115489e+03 |   +3.14% |  1.32e-11 |      
+      130 |   0.9446 |  1.241457e+03 |  +11.29% |  2.15e-11 |      
+      140 |   0.9260 |  1.576231e+03 |  +26.97% |  3.49e-11 |      
+      150 |   0.8931 |  1.951204e+03 |  +23.79% |  5.69e-11 |      
+      160 |   0.8747 |  2.166848e+03 |  +11.05% |  9.27e-11 |      
+      170 |   0.8357 |  2.727453e+03 |  +25.87% |  1.51e-10 |      
+      180 |   0.8074 |  3.108885e+03 |  +13.98% |  2.46e-10 |      
+      190 |   0.7833 |  3.552684e+03 |  +14.28% |  4.01e-10 |      
+      200 |   0.7432 |  3.958358e+03 |  +11.42% |  6.53e-10 |      
+      210 |   0.6977 |  4.443170e+03 |  +12.25% |  1.06e-09 |      
+      220 |   0.6520 |  4.864934e+03 |   +9.49% |  1.73e-09 |      
+      230 |   0.6145 |  5.276032e+03 |   +8.45% |  2.82e-09 |      
+      240 |   0.5661 |  5.695346e+03 |   +7.95% |  4.59e-09 |      
+      250 |   0.5233 |  6.076839e+03 |   +6.70% |  7.48e-09 |      
+      260 |   0.4664 |  6.383381e+03 |   +5.04% |  1.22e-08 |      
+      270 |   0.4223 |  6.681043e+03 |   +4.66% |  1.98e-08 |      
+      280 |   0.3704 |  6.949302e+03 |   +4.02% |  3.23e-08 |      
+      290 |   0.3220 |  7.109131e+03 |   +2.30% |  5.06e-08 |      
+      300 |   0.2814 |  7.240830e+03 |   +1.85% |  7.45e-08 |      
+      310 |   0.2394 |  7.372147e+03 |   +1.81% |  1.10e-07 |      
+      320 |   0.2005 |  7.457796e+03 |   +1.16% |  1.62e-07 |      
+      330 |   0.1683 |  7.557692e+03 |   +1.34% |  2.38e-07 |      
+      340 |   0.1439 |  7.668458e+03 |   +1.47% |  3.51e-07 |      
+      350 |   0.1183 |  7.749007e+03 |   +1.05% |  5.17e-07 |      
+      360 |   0.0981 |  7.815321e+03 |   +0.86% |  7.62e-07 |      
+      360 |   0.0981 |  7.815321e+03 |          |  7.92e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 360
+[INFO GPL-1002] Placed Cell Area             5316.7872
+[INFO GPL-1003] Available Free Area         10107.1936
+[INFO GPL-1004] Minimum Feasible Density        0.5300 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5845
+[INFO GPL-1008]     - For 80% usage of free space: 0.6575
+[INFO GPL-1014] Final placement area: 5316.79 (+0.00%)
+Design area 4964 um^2 48% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_1_place_gp_skip_io.odb
+Elapsed time: 0:00.90[h:]min:sec. CPU time: user 1.10 sys 0.51 (178%). Peak memory: 128516KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_1_place_gp_skip_io   .odb          0        2     1.79      125 88c7355c25
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_2_place_iop io_placement
+Running io_placement.tcl, stage 3_2_place_iop
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_1_place_gp_skip_io.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+place_pins -hor_layers met3 -ver_layers met2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 370
+[INFO PPL-0002] Number of I/O             44
+[INFO PPL-0003] Number of I/O w/sink      44
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 1250.42 um.
+Design area 4964 um^2 48% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_2_place_iop.odb
+Elapsed time: 0:00.69[h:]min:sec. CPU time: user 0.58 sys 0.08 (97%). Peak memory: 127132KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_2_place_iop          .odb          0        1     0.96      124 623b276dab
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_3_place_gp global_place
+Running global_place.tcl, stage 3_3_place_gp
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_2_place_iop.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[INFO RSZ-0026] Removed 27 buffers.
+Perform port buffering...
+[INFO RSZ-0027] Inserted 28 sky130_fd_sc_hd__clkdlybuf4s50_1 input buffers.
+[INFO RSZ-0028] Inserted 15 sky130_fd_sc_hd__clkdlybuf4s50_1 output buffers.
+global_placement -density 0.6 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  1.380  2.720 ) ( 103.500 103.360 ) um
+[INFO GPL-0016] Core area:                   10277.357 um^2
+[INFO GPL-0036] Movable instances area:       5117.408 um^2
+[INFO GPL-0037] Total instances area:         5287.571 um^2
+[INFO GPL-0035] Pin density area adjust:       564.714 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:               708
+[INFO GPL-0007] Movable instances:                 572
+[INFO GPL-0008] Fixed instances:                   136
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    611
+[INFO GPL-0011] Number of pins:                   2111
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 104.925 104.925 ) um
+[INFO GPL-0013] Placement BBox: (  1.380  2.720 ) ( 103.500 103.360 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                 10277.357 um^2
+[INFO GPL-0017] Fixed instances area:          170.163 um^2
+[INFO GPL-0018] Movable instances area:       5682.122 um^2
+[INFO GPL-0019] Utilization:                    56.219 %
+[INFO GPL-0020] Standard cells area:          5682.122 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 572	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000009 HPWL: 11861982
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000011 HPWL: 7467383
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000011 HPWL: 7310297
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000010 HPWL: 7234513
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000010 HPWL: 7164876
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:      9.934 um^2
+[INFO GPL-0025] Ideal bin area:                 16.556 um^2
+[INFO GPL-0026] Ideal bin count:                   620
+[INFO GPL-0027] Total bin area:              10277.357 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       6.383 *  6.290 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.8274 |  3.396426e+03 |   +0.00% |  2.47e-14 |      
+       10 |   0.7704 |  4.148003e+03 |  +22.13% |  4.02e-14 |      
+       20 |   0.7560 |  4.249315e+03 |   +2.44% |  6.55e-14 |      
+       30 |   0.7459 |  4.212190e+03 |   -0.87% |  1.07e-13 |      
+       40 |   0.7420 |  4.230265e+03 |   +0.43% |  1.74e-13 |      
+       50 |   0.7340 |  4.235835e+03 |   +0.13% |  2.83e-13 |      
+       60 |   0.7356 |  4.241770e+03 |   +0.14% |  4.61e-13 |      
+       70 |   0.7351 |  4.246118e+03 |   +0.10% |  7.51e-13 |      
+       80 |   0.7347 |  4.245577e+03 |   -0.01% |  1.22e-12 |      
+       90 |   0.7347 |  4.241670e+03 |   -0.09% |  1.99e-12 |      
+      100 |   0.7336 |  4.235905e+03 |   -0.14% |  3.25e-12 |      
+      110 |   0.7328 |  4.233852e+03 |   -0.05% |  5.29e-12 |      
+      120 |   0.7318 |  4.240286e+03 |   +0.15% |  8.61e-12 |      
+      130 |   0.7307 |  4.255939e+03 |   +0.37% |  1.40e-11 |      
+      140 |   0.7278 |  4.280896e+03 |   +0.59% |  2.29e-11 |      
+      150 |   0.7233 |  4.316845e+03 |   +0.84% |  3.72e-11 |      
+      160 |   0.7193 |  4.369355e+03 |   +1.22% |  6.06e-11 |      
+      170 |   0.7047 |  4.445617e+03 |   +1.75% |  9.88e-11 |      
+      180 |   0.6950 |  4.537145e+03 |   +2.06% |  1.61e-10 |      
+      190 |   0.6844 |  4.691837e+03 |   +3.41% |  2.62e-10 |      
+      200 |   0.6662 |  4.877853e+03 |   +3.96% |  4.27e-10 |      
+      210 |   0.6373 |  5.114276e+03 |   +4.85% |  6.95e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 213, overflow: 0.633, keep resizer changes at: 1, HPWL: 5161337
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       611
+    final |     -0.1% |       1 |       0 |             1 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 1 slew violations.
+[INFO RSZ-0039] Resized 1 instances.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |       582
+       58 |     +0.1% |       0 |        1 |       524
+      116 |     +0.1% |       0 |        1 |       466
+      174 |     +0.7% |       0 |        5 |       408
+      232 |     +0.9% |       0 |        6 |       350
+      290 |     +1.6% |       0 |       11 |       292
+      348 |     +3.1% |       0 |       22 |       234
+      406 |     +4.7% |       0 |       33 |       176
+      464 |     +5.3% |       0 |       37 |       118
+      522 |     +5.3% |       0 |       37 |        60
+      580 |     +9.2% |       0 |       65 |         2
+    final |     +9.4% |       0 |       66 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -7.5927375e-11
+[INFO GPL-0107] Timing-driven: repair_design delta area: 490.470 um^2 (+8.63%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 66 (+11.54%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 66, deleted: 0
+[INFO GPL-0110] Timing-driven: new target density: 0.6485269
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      220 |   0.6109 |  6.065834e+03 |  +18.61% |  1.13e-09 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 228
+      227 |   0.5983 |  6.195987e+03 |          |           |      
+      230 |   0.5899 |  6.265451e+03 |   +3.29% |  1.84e-09 |      
+      240 |   0.5553 |  6.468212e+03 |   +3.24% |  3.00e-09 |      
+      250 |   0.5143 |  6.805687e+03 |   +5.22% |  4.89e-09 |      
+      260 |   0.4663 |  7.085009e+03 |   +4.10% |  7.97e-09 |      
+      270 |   0.4297 |  7.351524e+03 |   +3.76% |  1.30e-08 |      
+      280 |   0.3874 |  7.657186e+03 |   +4.16% |  2.11e-08 |      
+      290 |   0.3432 |  7.913433e+03 |   +3.35% |  3.44e-08 |      
+      300 |   0.3038 |  8.097016e+03 |   +2.32% |  5.07e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[INFO GPL-0041] Total routing overflow: 0.0089
+[INFO GPL-0042] Number of overflowed tiles: 1 (0.44%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.0007
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.9974
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.9842
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.9526
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.9991
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      310 |   0.2706 |  8.240823e+03 |   +1.78% |  7.48e-08 |      
+      320 |   0.2378 |  8.397323e+03 |   +1.90% |  1.10e-07 |      
+      330 |   0.2041 |  8.495564e+03 |   +1.17% |  1.62e-07 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 335, overflow: 0.193, keep resizer changes at: 1, HPWL: 8542321
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       677
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |       582
+       58 |     -0.1% |       1 |        0 |       524
+      116 |     +0.0% |       1 |        1 |       466
+      174 |     -0.1% |       5 |        4 |       408
+      232 |     +0.3% |       6 |        8 |       350
+      290 |     +0.4% |      11 |       14 |       292
+      348 |     +0.5% |      22 |       26 |       234
+      406 |     +0.6% |      33 |       38 |       176
+      464 |     +1.2% |      37 |       46 |       118
+      522 |     +2.3% |      37 |       55 |        60
+      580 |     +2.2% |      65 |       82 |         2
+    final |     +2.2% |      66 |       83 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -1.0494028e-10
+[INFO GPL-0107] Timing-driven: repair_design delta area: 127.622 um^2 (+2.07%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 17 (+2.66%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 83, deleted: 66
+[INFO GPL-0110] Timing-driven: new target density: 0.6611538
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      340 |   0.1709 |  8.916752e+03 |   +4.96% |  2.39e-07 |      
+      350 |   0.1471 |  8.931223e+03 |   +0.16% |  3.52e-07 |      
+      360 |   0.1243 |  8.982891e+03 |   +0.58% |  5.19e-07 |      
+      370 |   0.1022 |  9.071959e+03 |   +0.99% |  7.64e-07 |      
+      372 |   0.0984 |  9.088099e+03 |          |  8.58e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 372
+[INFO GPL-1017] Routability mode iteration count: 74
+[INFO GPL-1005] Routability final weighted congestion: 0.9064
+[INFO GPL-1002] Placed Cell Area             6300.2146
+[INFO GPL-1003] Available Free Area         10107.1936
+[INFO GPL-1004] Minimum Feasible Density        0.5700 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.6926
+[INFO GPL-1008]     - For 80% usage of free space: 0.7792
+[INFO GPL-1011] Original area (um^2): 5682.12
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1013] Total timing-driven delta area: 618.09 (+10.88%)
+[INFO GPL-1014] Final placement area: 6300.21 (+10.88%)
+estimate_parasitics -placement
+Report metrics stage 3, global place...
+
+==========================================================================
+global place report_design_area
+--------------------------------------------------------------------------
+Design area 5906 um^2 57% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_3_place_gp.odb
+Elapsed time: 0:02.85[h:]min:sec. CPU time: user 1.70 sys 2.23 (137%). Peak memory: 247388KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_3_place_gp           .odb          2        4     1.38      241 4af9502872
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_4_place_resized resize
+Running resize.tcl, stage 3_4_place_resized
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_3_place_gp.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics -placement
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       694
+       10 |     +0.0% |       0 |       0 |             0 |       684
+       20 |     +0.0% |       0 |       0 |             0 |       674
+       30 |     +0.0% |       0 |       0 |             0 |       664
+       40 |     +0.0% |       0 |       0 |             0 |       654
+       50 |     +0.0% |       0 |       0 |             0 |       644
+       60 |     +0.0% |       0 |       0 |             0 |       634
+       70 |     +0.0% |       0 |       0 |             0 |       624
+       80 |     +0.0% |       0 |       0 |             0 |       614
+       90 |     +0.0% |       0 |       0 |             0 |       604
+      100 |     +0.0% |       0 |       0 |             0 |       594
+      110 |     +0.0% |       0 |       0 |             0 |       584
+      120 |     +0.0% |       0 |       0 |             0 |       574
+      130 |     +0.0% |       0 |       0 |             0 |       564
+      140 |     +0.0% |       0 |       0 |             0 |       554
+      150 |     +0.0% |       0 |       0 |             0 |       544
+      160 |     +0.0% |       0 |       0 |             0 |       534
+      170 |     +0.0% |       0 |       0 |             0 |       524
+      180 |     +0.0% |       0 |       0 |             0 |       514
+      190 |     +0.0% |       0 |       0 |             0 |       504
+      200 |     +0.0% |       0 |       0 |             0 |       494
+      210 |     +0.0% |       0 |       0 |             0 |       484
+      220 |     +0.0% |       0 |       0 |             0 |       474
+      230 |     +0.0% |       0 |       0 |             0 |       464
+      240 |     +0.0% |       0 |       0 |             0 |       454
+      250 |     +0.0% |       0 |       0 |             0 |       444
+      260 |     +0.0% |       0 |       0 |             0 |       434
+      270 |     +0.0% |       0 |       0 |             0 |       424
+      280 |     +0.0% |       0 |       0 |             0 |       414
+      290 |     +0.0% |       0 |       0 |             0 |       404
+      300 |     +0.0% |       0 |       0 |             0 |       394
+      310 |     +0.0% |       0 |       0 |             0 |       384
+      320 |     +0.0% |       0 |       0 |             0 |       374
+      330 |     +0.0% |       0 |       0 |             0 |       364
+      340 |     +0.0% |       0 |       0 |             0 |       354
+      350 |     +0.0% |       0 |       0 |             0 |       344
+      360 |     +0.0% |       0 |       0 |             0 |       334
+      370 |     +0.0% |       0 |       0 |             0 |       324
+      380 |     +0.0% |       0 |       0 |             0 |       314
+      390 |     +0.0% |       0 |       0 |             0 |       304
+      400 |     +0.0% |       0 |       0 |             0 |       294
+      410 |     +0.0% |       0 |       0 |             0 |       284
+      420 |     +0.0% |       0 |       0 |             0 |       274
+      430 |     +0.0% |       0 |       0 |             0 |       264
+      440 |     +0.0% |       0 |       0 |             0 |       254
+      450 |     +0.0% |       0 |       0 |             0 |       244
+      460 |     +0.0% |       0 |       0 |             0 |       234
+      470 |     +0.0% |       0 |       0 |             0 |       224
+      480 |     +0.0% |       0 |       0 |             0 |       214
+      490 |     +0.0% |       0 |       0 |             0 |       204
+      500 |     +0.0% |       0 |       0 |             0 |       194
+      510 |     +0.0% |       0 |       0 |             0 |       184
+      520 |     +0.0% |       0 |       0 |             0 |       174
+      530 |     +0.0% |       0 |       0 |             0 |       164
+      540 |     +0.0% |       0 |       0 |             0 |       154
+      550 |     +0.0% |       0 |       0 |             0 |       144
+      560 |     +0.0% |       0 |       0 |             0 |       134
+      570 |     +0.0% |       0 |       0 |             0 |       124
+      580 |     +0.0% |       0 |       0 |             0 |       114
+      590 |     +0.0% |       0 |       0 |             0 |       104
+      600 |     +0.0% |       0 |       0 |             0 |        94
+      610 |     +0.0% |       0 |       0 |             0 |        84
+      620 |     +0.0% |       0 |       0 |             0 |        74
+      630 |     +0.0% |       0 |       0 |             0 |        64
+      640 |     +0.0% |       0 |       0 |             0 |        54
+      650 |     +0.0% |       0 |       0 |             0 |        44
+      660 |     +0.0% |       0 |       0 |             0 |        34
+      670 |     +0.0% |       0 |       0 |             0 |        24
+      680 |     +0.0% |       0 |       0 |             0 |        14
+      690 |     +0.0% |       0 |       0 |             0 |         4
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.14s
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 5906 um^2 57% utilization.
+Instance count before 791, after 791
+Pin count before 2233, after 2233
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_4_place_resized.odb
+Elapsed time: 0:01.70[h:]min:sec. CPU time: user 1.31 sys 0.40 (100%). Peak memory: 146460KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb          1        2     1.01      143 4af9502872
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 3_5_place_dp detail_place
+Running detail_place.tcl, stage 3_5_place_dp
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_4_place_resized.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/2_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+detailed_placement
+[INFO DPL-0006] Core area: 10277.36 um^2
+[INFO DPL-0007] Movable instances area: 5735.50 um^2
+[INFO DPL-0008] Fixed instances area within core: 170.16 um^2
+[INFO DPL-0009] Utilization: 57.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 791 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         45 |        11 |        34
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.02s
+Placement Analysis
+---------------------------------
+total displacement       2278.8 u
+average displacement        2.9 u
+max displacement           22.8 u
+original HPWL            9112.7 u
+legalized HPWL          11282.7 u
+delta HPWL                   24 %
+
+improve_placement -max_displacement "5 1"
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 13600 2720 units.
+[INFO DPL-0320] Collected 180 fixed cells.
+[INFO DPL-0318] Collected 655 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (1380, 2720) - (103500, 103360)
+[INFO DPL-0310] Assigned 655 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 1.129014e+07.
+[INFO DPL-0302] End of matching; objective is 1.127315e+07, improvement is 0.15 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 1.092949e+07.
+[INFO DPL-0306] Pass   2 of global swaps; hpwl is 1.087793e+07.
+[INFO DPL-0307] End of global swaps; objective is 1.087793e+07, improvement is 3.51 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 1.081891e+07.
+[INFO DPL-0309] End of vertical swaps; objective is 1.081891e+07, improvement is 0.54 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 1.079075e+07.
+[INFO DPL-0305] End of reordering; objective is 1.079075e+07, improvement is 0.26 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using random generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator random called 13100 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 13100, swaps 2350, moves  3192 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 1.079075e+07, Scratch cost 1.049842e+07, Incremental cost 1.049842e+07, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 1.049842e+07.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 2.71 percent.
+[INFO DPL-0332] End of pass, Generator random called 13100 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 26200, swaps 4540, moves  6297 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 1.049842e+07, Scratch cost 1.037317e+07, Incremental cost 1.037317e+07, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 1.037317e+07.
+[INFO DPL-0327] Pass   2 of random improver; improvement in cost is 1.19 percent.
+[INFO DPL-0332] End of pass, Generator random called 13100 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 39300, swaps 6748, moves  9494 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 1.037317e+07, Scratch cost 1.030355e+07, Incremental cost 1.030355e+07, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 1.030355e+07.
+[INFO DPL-0327] Pass   3 of random improver; improvement in cost is 0.67 percent.
+[INFO DPL-0328] End of random improver; improvement is 4.514997 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 218 cell flips.
+[INFO DPL-0384] End of flipping; objective is 9.934656e+06, improvement is 3.58 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Detailed Improvement Results
+------------------------------------------
+Original HPWL            11282.7 u (    4712.7,     6570.0)
+Final HPWL                9924.5 u (    4220.0,     5704.5)
+Delta HPWL                 -12.0 % (     -10.5,      -13.2)
+
+optimize_mirroring
+[INFO DPL-0020] Mirrored 36 instances
+[INFO DPL-0021] HPWL before            9924.5 u
+[INFO DPL-0022] HPWL after             9912.4 u
+[INFO DPL-0023] HPWL delta               -0.1 %
+[INFO FLW-0012] Placement violations .
+estimate_parasitics -placement
+Report metrics stage 3, detailed place...
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 5906 um^2 57% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_5_place_dp.odb
+write_sdc -no_timestamp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_place.sdc
+Elapsed time: 0:01.89[h:]min:sec. CPU time: user 1.61 sys 0.29 (100%). Peak memory: 133388KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_5_place_dp           .odb          1        2     1.01      130 bab7ccba52
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_5_place_dp.odb /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_place.odb
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_place.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/3_place.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_8
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 79 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 79.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(1645, 6860), (96405, 101940)].
+[INFO CTS-0024]  Normalized sink region: [(0.120956, 0.504412), (7.0886, 7.49559)].
+[INFO CTS-0025]     Width:  6.9676.
+[INFO CTS-0026]     Height: 6.9912.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 40
+    Sub-region size: 6.9676 X 3.4956
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 20
+    Sub-region size: 3.4838 X 3.4956
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 3.4838 X 1.7478
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 79.
+[INFO CTS-0018]     Created 9 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 9 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:1, 8:1, 9:2, 10:2, 13:1, 14:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 86
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 149.80 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 7
+[INFO CTS-0500] Runtime: 3.24s
+estimate_parasitics -placement
+detailed_placement
+[INFO DPL-0006] Core area: 10277.36 um^2
+[INFO DPL-0007] Movable instances area: 5955.71 um^2
+[INFO DPL-0008] Fixed instances area within core: 170.16 um^2
+[INFO DPL-0009] Utilization: 59.6%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 807 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 0.
+[INFO DPL-0500] Runtime: 0.01s
+Placement Analysis
+---------------------------------
+total displacement        766.6 u
+average displacement        0.9 u
+max displacement           19.5 u
+original HPWL           10416.0 u
+legalized HPWL          10904.7 u
+delta HPWL                    5 %
+
+estimate_parasitics -placement
+repair_timing -setup_margin 0 -hold_margin 0 -phases LEGACY -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 5 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 5 out of 5 (100.00%) violating endpoints...
+[INFO RSZ-0221] Using custom phase sequence: LEGACY
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.070 |       -0.2 |       -0.2 |      5 | uart_tx_inst.prescale_reg\[11\]$_SDFFE_PP0P_/D
+       2* |       0 |       1 |        0 |      0 |     0 |    +0.0% |   -0.062 |       -0.1 |       -0.1 |      5 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+       6* |       0 |       2 |        2 |      0 |     1 |    +0.3% |   -0.054 |       -0.1 |       -0.1 |      5 | uart_rx_inst.prescale_reg\[14\]$_SDFFE_PP0P_/D
+       9* |       0 |       4 |        2 |      0 |     1 |    +0.4% |    0.010 |        0.0 |        0.0 |      5 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      10* |       0 |       4 |        2 |      0 |     1 |    +0.4% |    0.010 |        0.0 |        0.0 |      5 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      10* |       0 |       4 |        2 |      0 |     1 |    +0.4% |    0.010 |        0.0 |        0.0 |      5 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      11* |       0 |       4 |        2 |      0 |     1 |    +0.4% |    0.010 |        0.0 |        0.0 |      5 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      11* |       0 |       4 |        2 |      0 |     1 |    +0.4% |    0.010 |        0.0 |        0.0 |      5 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+    final |       0 |       4 |        2 |      0 |     1 |    +0.4% |    0.010 |        0.0 |        0.0 |      0 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 2 buffers.
+[INFO RSZ-0051] Resized 4 instances: 4 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 1 instances.
+[INFO RSZ-0505] Runtime: 0.38s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.00s
+detailed_placement
+[INFO DPL-0006] Core area: 10277.36 um^2
+[INFO DPL-0007] Movable instances area: 5981.99 um^2
+[INFO DPL-0008] Fixed instances area within core: 170.16 um^2
+[INFO DPL-0009] Utilization: 59.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 809 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 0.
+[INFO DPL-0500] Runtime: 0.01s
+Placement Analysis
+---------------------------------
+total displacement         28.4 u
+average displacement        0.0 u
+max displacement            6.4 u
+original HPWL           10912.4 u
+legalized HPWL          10936.1 u
+delta HPWL                    0 %
+
+check_placement -verbose
+estimate_parasitics -placement
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 6152 um^2 60% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/4_1_cts.odb
+write_sdc -no_timestamp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/4_cts.sdc
+Elapsed time: 0:04.96[h:]min:sec. CPU time: user 4.50 sys 0.56 (101%). Peak memory: 172688KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+4_1_cts                .odb          4        5     1.02      168 b7d823ea00
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/4_1_cts.odb /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/4_cts.odb
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/4_cts.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/4_cts.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   uart
+Die area:                 ( 0 0 ) ( 104925 104925 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     809
+Number of terminals:      46
+Number of snets:          2
+Number of nets:           705
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 121.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 18308.
+[INFO DRT-0033] mcon shape region query size = 10376.
+[INFO DRT-0033] met1 shape region query size = 2523.
+[INFO DRT-0033] via shape region query size = 665.
+[INFO DRT-0033] met2 shape region query size = 432.
+[INFO DRT-0033] via2 shape region query size = 532.
+[INFO DRT-0033] met3 shape region query size = 410.
+[INFO DRT-0033] via3 shape region query size = 532.
+[INFO DRT-0033] met4 shape region query size = 165.
+[INFO DRT-0033] via4 shape region query size = 25.
+[INFO DRT-0033] met5 shape region query size = 39.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 967 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 121 unique inst patterns.
+[INFO DRT-0084]   Complete 422 groups.
+#scanned instances     = 809
+#unique  instances     = 121
+#stdCellGenAp          = 3587
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 2815
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 2262
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:53, elapsed time = 00:00:15, memory = 133.23 (MB), peak = 132.99 (MB)
+Took 16 seconds: pin_access
+global_route -congestion_report_file /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/reports/sky130hd/uart/W3_REF01/congestion.rpt -congestion_iterations 30 -congestion_report_iter_step 5 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 1242
+[INFO GRT-0019] Found 10 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 32
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal       2822          2174          22.96%
+met2       Vertical         2758          2114          23.35%
+met3       Horizontal       2019          1574          22.04%
+met4       Vertical         1344           994          26.04%
+met5       Horizontal        336           210          37.50%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 3658
+[INFO GRT-0198] Via related Steiner nodes: 53
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 4476
+[INFO GRT-0112] Final usage 3D: 15297
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1              2174           833           38.32%             0 /  0 /  0
+met2              2114           874           41.34%             0 /  0 /  0
+met3              1574            48            3.05%             0 /  0 /  0
+met4               994           114           11.47%             0 /  0 /  0
+met5               210             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total             7066          1869           26.45%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 21914 um
+[INFO GRT-0014] Routed nets: 700
+[INFO GRT-0303] Global routing runtime = 00:00:00
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+estimate_parasitics -global_routing
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       712
+       10 |     +0.0% |       0 |       0 |             0 |       702
+       20 |     +0.0% |       0 |       0 |             0 |       692
+       30 |     +0.0% |       0 |       0 |             0 |       682
+       40 |     +0.0% |       0 |       0 |             0 |       672
+       50 |     +0.0% |       0 |       0 |             0 |       662
+       60 |     +0.0% |       0 |       0 |             0 |       652
+       70 |     +0.0% |       0 |       0 |             0 |       642
+       80 |     +0.0% |       0 |       0 |             0 |       632
+       90 |     +0.0% |       0 |       0 |             0 |       622
+      100 |     +0.0% |       0 |       0 |             0 |       612
+      110 |     +0.0% |       0 |       0 |             0 |       602
+      120 |     +0.0% |       0 |       0 |             0 |       592
+      130 |     +0.0% |       0 |       0 |             0 |       582
+      140 |     +0.0% |       0 |       0 |             0 |       572
+      150 |     +0.0% |       0 |       0 |             0 |       562
+      160 |     +0.0% |       0 |       0 |             0 |       552
+      170 |     +0.0% |       0 |       0 |             0 |       542
+      180 |     +0.0% |       0 |       0 |             0 |       532
+      190 |     +0.0% |       0 |       0 |             0 |       522
+      200 |     +0.0% |       0 |       0 |             0 |       512
+      210 |     +0.0% |       0 |       0 |             0 |       502
+      220 |     +0.0% |       0 |       0 |             0 |       492
+      230 |     +0.0% |       0 |       0 |             0 |       482
+      240 |     +0.0% |       0 |       0 |             0 |       472
+      250 |     +0.0% |       0 |       0 |             0 |       462
+      260 |     +0.0% |       0 |       0 |             0 |       452
+      270 |     +0.0% |       0 |       0 |             0 |       442
+      280 |     +0.0% |       0 |       0 |             0 |       432
+      290 |     +0.0% |       0 |       0 |             0 |       422
+      300 |     +0.0% |       0 |       0 |             0 |       412
+      310 |     +0.0% |       0 |       0 |             0 |       402
+      320 |     +0.0% |       0 |       0 |             0 |       392
+      330 |     +0.0% |       0 |       0 |             0 |       382
+      340 |     +0.0% |       0 |       0 |             0 |       372
+      350 |     +0.0% |       0 |       0 |             0 |       362
+      360 |     +0.0% |       0 |       0 |             0 |       352
+      370 |     +0.0% |       0 |       0 |             0 |       342
+      380 |     +0.0% |       0 |       0 |             0 |       332
+      390 |     +0.0% |       0 |       0 |             0 |       322
+      400 |     +0.0% |       0 |       0 |             0 |       312
+[WARNING RSZ-0104] Net _486_ only has one pin. Check if it is intended to be dangling.
+      410 |     +0.0% |       0 |       0 |             0 |       302
+[WARNING RSZ-0104] Net _485_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _484_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _483_ only has one pin. Check if it is intended to be dangling.
+      420 |     +0.0% |       0 |       0 |             0 |       292
+[WARNING RSZ-0104] Net _482_ only has one pin. Check if it is intended to be dangling.
+      430 |     +0.0% |       0 |       0 |             0 |       282
+      440 |     +0.0% |       0 |       0 |             0 |       272
+      450 |     +0.0% |       0 |       0 |             0 |       262
+      460 |     +0.0% |       0 |       0 |             0 |       252
+      470 |     +0.0% |       0 |       0 |             0 |       242
+      480 |     +0.0% |       0 |       0 |             0 |       232
+      490 |     +0.0% |       0 |       0 |             0 |       222
+      500 |     +0.0% |       0 |       0 |             0 |       212
+      510 |     +0.0% |       0 |       0 |             0 |       202
+      520 |     +0.0% |       0 |       0 |             0 |       192
+      530 |     +0.0% |       0 |       0 |             0 |       182
+      540 |     +0.0% |       0 |       0 |             0 |       172
+      550 |     +0.0% |       0 |       0 |             0 |       162
+      560 |     +0.0% |       0 |       0 |             0 |       152
+      570 |     +0.0% |       0 |       0 |             0 |       142
+      580 |     +0.0% |       0 |       0 |             0 |       132
+      590 |     +0.0% |       0 |       0 |             0 |       122
+      600 |     +0.0% |       0 |       0 |             0 |       112
+      610 |     +0.0% |       0 |       0 |             0 |       102
+      620 |     +0.0% |       0 |       0 |             0 |        92
+      630 |     +0.0% |       0 |       0 |             0 |        82
+      640 |     +0.0% |       0 |       0 |             0 |        72
+      650 |     +0.0% |       0 |       0 |             0 |        62
+      660 |     +0.0% |       0 |       0 |             0 |        52
+      670 |     +0.0% |       0 |       0 |             0 |        42
+      680 |     +0.0% |       0 |       0 |             0 |        32
+      690 |     +0.0% |       0 |       0 |             0 |        22
+      700 |     +0.0% |       0 |       0 |             0 |        12
+      710 |     +0.0% |       0 |       0 |             0 |         2
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.25s
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 10277.36 um^2
+[INFO DPL-0007] Movable instances area: 5981.99 um^2
+[INFO DPL-0008] Fixed instances area within core: 170.16 um^2
+[INFO DPL-0009] Utilization: 59.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 809 cells
+[INFO DPL-0500] Runtime: 0.00s
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL           10936.1 u
+legalized HPWL          10936.1 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/reports/sky130hd/uart/W3_REF01/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics -global_routing
+repair_timing -setup_margin 0 -hold_margin 0 -phases LEGACY -repair_tns 100 -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 21 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 21 out of 21 (100.00%) violating endpoints...
+[INFO RSZ-0221] Using custom phase sequence: LEGACY
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.122 |       -0.9 |       -1.7 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+       9* |       0 |       3 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.3 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      10* |       0 |       3 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.3 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      15* |       0 |       3 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.3 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      18* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      19* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      20* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      20* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      21* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      22* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      23* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      24* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      25* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      26* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      27* |       0 |       4 |        2 |      0 |     3 |    +0.7% |   -0.054 |       -0.2 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      29* |       0 |       5 |        2 |      0 |     3 |    +0.8% |   -0.054 |       -0.1 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      30* |       0 |       5 |        2 |      0 |     3 |    +0.8% |   -0.054 |       -0.1 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      30* |       0 |       5 |        2 |      0 |     3 |    +0.8% |   -0.054 |       -0.1 |       -0.3 |     21 | uart_rx_inst.prescale_reg\[10\]$_SDFFE_PP0P_/D
+      32* |       0 |       6 |        2 |      0 |     3 |    +0.9% |   -0.042 |       -0.1 |       -0.2 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      33* |       0 |       6 |        2 |      0 |     3 |    +0.9% |   -0.042 |       -0.1 |       -0.2 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      34* |       0 |       6 |        2 |      0 |     3 |    +0.9% |   -0.042 |       -0.1 |       -0.2 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      36* |       0 |       7 |        2 |      0 |     3 |    +1.0% |   -0.042 |       -0.1 |       -0.1 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      38* |       0 |       7 |        2 |      0 |     3 |    +1.0% |   -0.042 |       -0.1 |       -0.1 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      39* |       0 |       7 |        2 |      0 |     3 |    +1.0% |   -0.042 |       -0.1 |       -0.1 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      40* |       0 |       7 |        2 |      0 |     3 |    +1.0% |   -0.042 |       -0.1 |       -0.1 |     21 | uart_tx_inst.prescale_reg\[7\]$_SDFFE_PP0P_/D
+      41* |       0 |       8 |        2 |      0 |     3 |    +1.1% |   -0.033 |       -0.1 |       -0.1 |     21 | uart_tx_inst.prescale_reg\[11\]$_SDFFE_PP0P_/D
+      41* |       0 |       8 |        2 |      0 |     3 |    +1.1% |   -0.033 |       -0.1 |       -0.1 |     21 | uart_tx_inst.prescale_reg\[11\]$_SDFFE_PP0P_/D
+    final |       0 |       8 |        2 |      0 |     3 |    +1.1% |   -0.033 |       -0.1 |       -0.1 |      3 | uart_tx_inst.prescale_reg\[11\]$_SDFFE_PP0P_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 2 buffers.
+[INFO RSZ-0051] Resized 8 instances: 8 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 3 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 5.17s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.01s
+Took 6 seconds: repair_timing -setup_margin 0 -hold_margin 0 -phases LEGACY -repair_tns 100 -verbose
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 10277.36 um^2
+[INFO DPL-0007] Movable instances area: 6047.05 um^2
+[INFO DPL-0008] Fixed instances area within core: 170.16 um^2
+[INFO DPL-0009] Utilization: 60.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 811 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         30 |         8 |        22
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.03s
+Placement Analysis
+---------------------------------
+total displacement         45.0 u
+average displacement        0.1 u
+max displacement            9.1 u
+original HPWL           10961.0 u
+legalized HPWL          11003.1 u
+delta HPWL                    0 %
+
+check_placement -verbose
+global_route -end_incremental -congestion_report_file /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/reports/sky130hd/uart/W3_REF01/congestion_post_repair_timing.rpt
+estimate_parasitics -global_routing
+global_route -start_incremental
+global_route -end_incremental -congestion_report_file /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/reports/sky130hd/uart/W3_REF01/congestion_post_recover_power.rpt
+Repair antennas...
+[INFO GRT-0012] Found 0 antenna violations.
+check_placement -verbose
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics -global_routing
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 6217 um^2 60% utilization.
+[INFO FLW-0007] clock core_clock period 2.400000
+[WARNING FLW-0010] more than one clock found. Skipping sdc update.
+[INFO FLW-0011] Path endpoint path count 123
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_1_grt.odb
+write_sdc -no_timestamp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_1_grt.sdc
+Elapsed time: 0:24.06[h:]min:sec. CPU time: user 59.61 sys 8.04 (281%). Peak memory: 269776KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb         24       68     2.81      263 2ac4e775de
+5_1_grt                .sdc                                       7cbd06e139
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 5_2_route detail_route
+Running detail_route.tcl, stage 5_2_route
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_1_grt.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_1_grt.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+detailed_route -output_drc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/reports/sky130hd/uart/W3_REF01/5_route_drc.rpt -output_maze /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   uart
+Die area:                 ( 0 0 ) ( 104925 104925 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     811
+Number of terminals:      46
+Number of snets:          2
+Number of nets:           707
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 126.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 18458.
+[INFO DRT-0033] mcon shape region query size = 10480.
+[INFO DRT-0033] met1 shape region query size = 2527.
+[INFO DRT-0033] via shape region query size = 665.
+[INFO DRT-0033] met2 shape region query size = 432.
+[INFO DRT-0033] via2 shape region query size = 532.
+[INFO DRT-0033] met3 shape region query size = 410.
+[INFO DRT-0033] via3 shape region query size = 532.
+[INFO DRT-0033] met4 shape region query size = 165.
+[INFO DRT-0033] via4 shape region query size = 25.
+[INFO DRT-0033] met5 shape region query size = 39.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1002 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 126 unique inst patterns.
+[INFO DRT-0084]   Complete 424 groups.
+#scanned instances     = 811
+#unique  instances     = 126
+#stdCellGenAp          = 3710
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 2892
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 2266
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:58, elapsed time = 00:00:14, memory = 230.14 (MB), peak = 229.92 (MB)
+
+[INFO DRT-0157] Number of guides:     4741
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 15 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 15 STEP 6900 ;
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 1764.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 1389.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 681.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 43.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 19.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 231.05 (MB), peak = 230.85 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 2464 vertical wires in 1 frboxes and 1432 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 295 vertical wires in 1 frboxes and 383 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 241.04 (MB), peak = 240.65 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 241.04 (MB), peak = 240.65 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 241.22 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 264.72 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 267.32 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:03, memory = 257.34 (MB).
+    Completing 50% with 33 violations.
+    elapsed time = 00:00:03, memory = 291.19 (MB).
+    Completing 60% with 33 violations.
+    elapsed time = 00:00:09, memory = 285.98 (MB).
+    Completing 70% with 69 violations.
+    elapsed time = 00:00:09, memory = 313.72 (MB).
+    Completing 80% with 69 violations.
+    elapsed time = 00:00:15, memory = 287.87 (MB).
+    Completing 100% with 171 violations.
+    elapsed time = 00:00:24, memory = 314.52 (MB).
+[INFO DRT-0199]   Number of violations = 206.
+Viol/Layer        mcon   met1   met2   met3   via3   met4
+Cut Spacing          1      0      0      0      0      0
+Metal Spacing        0     23     17      4      0      0
+Recheck              0     22      9      2      0      2
+Short                0    121      2      0      1      2
+[INFO DRT-0267] cpu time = 00:00:25, elapsed time = 00:00:24, memory = 646.52 (MB), peak = 645.97 (MB)
+Total wire length = 13213 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 6396 um.
+Total wire length on LAYER met2 = 6264 um.
+Total wire length on LAYER met3 = 192 um.
+Total wire length on LAYER met4 = 359 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 4518.
+Up-via summary (total 4518):
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2288
+           met1    2162
+           met2      43
+           met3      25
+           met4       0
+-----------------------
+               4518
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 206 violations.
+    elapsed time = 00:00:00, memory = 653.90 (MB).
+    Completing 20% with 206 violations.
+    elapsed time = 00:00:00, memory = 653.90 (MB).
+    Completing 30% with 206 violations.
+    elapsed time = 00:00:00, memory = 653.90 (MB).
+    Completing 40% with 206 violations.
+    elapsed time = 00:00:01, memory = 653.90 (MB).
+    Completing 50% with 207 violations.
+    elapsed time = 00:00:02, memory = 689.00 (MB).
+    Completing 60% with 207 violations.
+    elapsed time = 00:00:05, memory = 696.28 (MB).
+    Completing 70% with 202 violations.
+    elapsed time = 00:00:06, memory = 696.28 (MB).
+    Completing 80% with 202 violations.
+    elapsed time = 00:00:08, memory = 696.28 (MB).
+    Completing 100% with 185 violations.
+    elapsed time = 00:00:16, memory = 704.58 (MB).
+[INFO DRT-0199]   Number of violations = 185.
+Viol/Layer        met1   met2
+Metal Spacing       36      9
+Short              133      7
+[INFO DRT-0267] cpu time = 00:00:20, elapsed time = 00:00:16, memory = 704.68 (MB), peak = 740.85 (MB)
+Total wire length = 13186 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 6437 um.
+Total wire length on LAYER met2 = 6156 um.
+Total wire length on LAYER met3 = 205 um.
+Total wire length on LAYER met4 = 386 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 4512.
+Up-via summary (total 4512):
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2283
+           met1    2145
+           met2      55
+           met3      29
+           met4       0
+-----------------------
+               4512
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 185 violations.
+    elapsed time = 00:00:00, memory = 704.68 (MB).
+    Completing 20% with 185 violations.
+    elapsed time = 00:00:00, memory = 710.11 (MB).
+    Completing 30% with 185 violations.
+    elapsed time = 00:00:00, memory = 710.11 (MB).
+    Completing 40% with 185 violations.
+    elapsed time = 00:00:04, memory = 710.11 (MB).
+    Completing 50% with 171 violations.
+    elapsed time = 00:00:04, memory = 710.77 (MB).
+    Completing 60% with 171 violations.
+    elapsed time = 00:00:10, memory = 715.20 (MB).
+    Completing 70% with 158 violations.
+    elapsed time = 00:00:10, memory = 715.20 (MB).
+    Completing 80% with 158 violations.
+    elapsed time = 00:00:14, memory = 715.20 (MB).
+    Completing 100% with 169 violations.
+    elapsed time = 00:00:24, memory = 718.13 (MB).
+[INFO DRT-0199]   Number of violations = 169.
+Viol/Layer        met1   met2
+Metal Spacing       22      8
+Short              129     10
+[INFO DRT-0267] cpu time = 00:00:25, elapsed time = 00:00:24, memory = 718.23 (MB), peak = 740.85 (MB)
+Total wire length = 13199 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 6455 um.
+Total wire length on LAYER met2 = 6186 um.
+Total wire length on LAYER met3 = 198 um.
+Total wire length on LAYER met4 = 358 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 4540.
+Up-via summary (total 4540):
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2288
+           met1    2167
+           met2      59
+           met3      26
+           met4       0
+-----------------------
+               4540
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 169 violations.
+    elapsed time = 00:00:00, memory = 718.23 (MB).
+    Completing 20% with 169 violations.
+    elapsed time = 00:00:00, memory = 718.23 (MB).
+    Completing 30% with 169 violations.
+    elapsed time = 00:00:00, memory = 718.23 (MB).
+    Completing 40% with 169 violations.
+    elapsed time = 00:00:02, memory = 718.23 (MB).
+    Completing 50% with 148 violations.
+    elapsed time = 00:00:02, memory = 718.23 (MB).
+    Completing 60% with 148 violations.
+    elapsed time = 00:00:07, memory = 743.12 (MB).
+    Completing 70% with 91 violations.
+    elapsed time = 00:00:07, memory = 743.12 (MB).
+    Completing 80% with 91 violations.
+    elapsed time = 00:00:12, memory = 752.64 (MB).
+    Completing 100% with 6 violations.
+    elapsed time = 00:00:25, memory = 752.64 (MB).
+[INFO DRT-0199]   Number of violations = 6.
+Viol/Layer        met1
+Metal Spacing        4
+Short                2
+[INFO DRT-0267] cpu time = 00:00:26, elapsed time = 00:00:25, memory = 752.64 (MB), peak = 789.88 (MB)
+Total wire length = 13142 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5966 um.
+Total wire length on LAYER met2 = 6229 um.
+Total wire length on LAYER met3 = 579 um.
+Total wire length on LAYER met4 = 367 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 4613.
+Up-via summary (total 4613):
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2286
+           met1    2174
+           met2     125
+           met3      28
+           met4       0
+-----------------------
+               4613
+
+
+[INFO DRT-0195] Start 4th guides tiles iteration.
+    Completing 30% with 6 violations.
+    elapsed time = 00:00:00, memory = 752.64 (MB).
+    Completing 60% with 6 violations.
+    elapsed time = 00:00:00, memory = 752.64 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 752.64 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 752.64 (MB), peak = 789.88 (MB)
+Total wire length = 13143 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5966 um.
+Total wire length on LAYER met2 = 6229 um.
+Total wire length on LAYER met3 = 579 um.
+Total wire length on LAYER met4 = 367 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 4613.
+Up-via summary (total 4613):
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2286
+           met1    2174
+           met2     125
+           met3      28
+           met4       0
+-----------------------
+               4613
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 13143 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5966 um.
+Total wire length on LAYER met2 = 6229 um.
+Total wire length on LAYER met3 = 579 um.
+Total wire length on LAYER met4 = 367 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 4613.
+Up-via summary (total 4613):
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2286
+           met1    2174
+           met2     125
+           met3      28
+           met4       0
+-----------------------
+               4613
+
+
+[INFO DRT-0267] cpu time = 00:01:39, elapsed time = 00:01:32, memory = 752.77 (MB), peak = 789.88 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 107.55s
+Took 108 seconds: detailed_route -output_drc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/reports/sky130hd/uart/W3_REF01/5_route_drc.rpt -output_maze /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO GRT-0012] Found 0 antenna violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Design area 6217 um^2 60% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_2_route.odb
+Elapsed time: 1:48.96[h:]min:sec. CPU time: user 155.87 sys 5.55 (148%). Peak memory: 808836KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_2_route              .odb        108      161     1.48      789 501e01ea4d
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 5_3_fillcell fillcell
+Running fillcell.tcl, stage 5_3_fillcell
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_2_route.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_1_grt.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+[INFO DPL-0001] Placed 948 filler instances.
+Design area 6217 um^2 60% utilization.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_3_fillcell.odb
+Elapsed time: 0:00.73[h:]min:sec. CPU time: user 0.60 sys 0.11 (98%). Peak memory: 130720KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_3_fillcell           .odb          0        1     0.97      127 eb3c721cc6
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_3_fillcell.odb /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_route.odb
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_1_grt.sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_route.sdc
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_route.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_route.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+exec cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_route.odb /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_1_fill.odb
+Elapsed time: 0:01.12[h:]min:sec. CPU time: user 0.93 sys 0.17 (97%). Peak memory: 127884KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_1_fill               .odb          1        1     0.98      124 eb3c721cc6
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/5_route.sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_1_fill.sdc
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_1_fill.odb
+read_sdc /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_1_fill.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+write_db /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_final.odb
+write_sdc -no_timestamp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_final.sdc
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation uart (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 2517 rc segments
+[INFO RCX-0439] Coupling Cap extraction uart ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 53% of 4807 wires extracted
+[INFO RCX-0442] 100% of 4807 wires extracted
+[INFO RCX-0045] Extract 707 nets, 3219 rsegs, 3219 caps, 4916 ccs
+[INFO RCX-0443] 707 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 6.43e-03 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 1.98e-04 V
+Worstcase IR drop: 8.85e-04 V
+Percentage drop  : 0.05 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 6.43e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 4.31e-04 V
+Average voltage  : 1.13e-04 V
+Average IR drop  : 1.13e-04 V
+Worstcase IR drop: 4.31e-04 V
+Percentage drop  : 0.02 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                               948    4060.14
+  Tap cell                                136     170.16
+  Clock buffer                             10     127.62
+  Timing Repair Buffer                    130    1094.80
+  Inverter                                 12      45.04
+  Clock inverter                            6      92.59
+  Sequential cell                          79    1751.68
+  Multi-Input combinational cell          438    2935.32
+  Total                                  1759   10277.36
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 6217 um^2 60% utilization.
+Elapsed time: 0:01.83[h:]min:sec. CPU time: user 1.65 sys 0.24 (103%). Peak memory: 141676KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             1        2     1.03      138 N/A
+cp /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/objects/sky130hd/uart/W3_REF01/klayout_tech.lef
+/usr/bin/python3 /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/util/generate_klayout_tech.py \
+	--template /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/sky130hd.lyt \
+	--output /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/objects/sky130hd/uart/W3_REF01/klayout.lyt \
+	--lef-files /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/objects/sky130hd/uart/W3_REF01/klayout_tech.lef /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef   \
+	   \
+	--map-files 
+/usr/bin/python3 /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/run_command.py --log /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/logs/sky130hd/uart/W3_REF01/6_1_merge.log --tee -- \
+        /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/scripts/klayout.sh -zz -rd design_name=uart \
+        -rd in_def=/home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_final.def \
+        -rd in_files="/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds  " \
+        -rd seal_file="" \
+        -rd out_file=/home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_1_merged.gds \
+        -rd tech_file=/home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/objects/sky130hd/uart/W3_REF01/klayout.lyt \
+        -rd layer_map= \
+        -r /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/util/def2stream.py
+KLayout 0.28.16
+[INFO] Reporting cells prior to loading DEF ...
+	/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 0:02.55[h:]min:sec. CPU time: user 2.23 sys 0.31 (99%). Peak memory: 383116KB.
+cp /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_1_merged.gds /home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/results/sky130hd/uart/W3_REF01/6_final.gds
+/home/vksankar18/IITB_Winter_Project_I1/GitHub_Submission/I1_Physical_Design_UART/Week3/orfs_work/logs/sky130hd/uart/W3_REF01
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        0     0.95       25 62489d7785
+1_2_yosys              .v            3        3     0.99       43 1e61909ca8
+1_2_yosys              .sdc                                       b2da598958
+1_synth                .odb          0        1     0.99      126 69a65d686d
+1_synth                .sdc                                       f468c37346
+2_1_floorplan          .odb          1        1     0.97      144 ba1a8927c1
+2_1_floorplan          .sdc                                       f468c37346
+2_2_floorplan_macro    .odb          0        1     0.98      123 ba1a8927c1
+2_3_floorplan_tapcell  .odb          0        1     1.00      122 81fdeda27a
+2_4_floorplan_pdn      .odb          0        1     0.98      126 0a2ad589fb
+3_1_place_gp_skip_io   .odb          0        2     1.79      125 88c7355c25
+3_2_place_iop          .odb          0        1     0.96      124 623b276dab
+3_3_place_gp           .odb          2        4     1.38      241 4af9502872
+3_4_place_resized      .odb          1        2     1.01      143 4af9502872
+3_5_place_dp           .odb          1        2     1.01      130 bab7ccba52
+4_1_cts                .odb          4        5     1.02      168 b7d823ea00
+5_1_grt                .odb         24       68     2.81      263 2ac4e775de
+5_1_grt                .sdc                                       7cbd06e139
+5_2_route              .odb        108      161     1.48      789 501e01ea4d
+5_3_fillcell           .odb          0        1     0.97      127 eb3c721cc6
+6_1_fill               .odb          1        1     0.98      124 eb3c721cc6
+6_1_fill               .sdc                                       7cbd06e139
+6_1_merge                            2        3     1.00      374 N/A
+6_report                             1        2     1.03      138 N/A
+Total                              148      257     1.61      789
